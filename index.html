@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Supawit Wadsathorn · Quantum physics</title>
+  <meta name="claude:search" content="A dark one-page personal research website for a quantum physics student, with an animated quantum-to-classical probability cloud as the intro. Sections read like a paper: abstract, research, publications, a timeline, teaching, awards and contact. Academic homepage or portfolio.">
+  <meta name="description" content="Supawit (Fame) Wadsathorn, quantum physics researcher at Mahidol University, Bangkok. The quantum-to-classical transition, quantum coherence and non-Hermitian quantum mechanics.">
+  <meta name="theme-color" content="#0b0c0e">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230b0c0e'/><ellipse cx='50' cy='50' rx='34' ry='12' fill='none' stroke='%23f0883e' stroke-width='4' transform='rotate(45 50 50)'/><ellipse cx='50' cy='50' rx='34' ry='12' fill='none' stroke='%23f0883e' stroke-width='4' transform='rotate(-45 50 50)'/><circle cx='50' cy='50' r='6' fill='%23f0883e'/></svg>">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<!-- ===================================================================
+  HOW TO EDIT THIS PAGE
+  - All the text is in this file. Look for "✏️ EDIT" comments.
+  - To add an item (paper, milestone, award...), copy one <li>...</li> and change it.
+  - Your photo: save it as assets/photo.jpg and change src="assets/photo.svg"
+    to src="assets/photo.jpg" (it is shown in black and white on purpose).
+  - The quantum cloud at the top is drawn by the small script at the bottom.
+==================================================================== -->
+
+<!-- ===================== INTRO ===================== -->
+<header class="intro" id="top">
+  <canvas id="qc" aria-hidden="true"></canvas>
+  <div class="intro-inner">
+    <div class="topbar">
+      <span class="mono">S. Wadsathorn <span class="accent">·</span> ศุภวิชญ์ วัดสาทร</span>
+      <span class="mono"><a href="#correspondence">Contact ↘</a></span>
+    </div>
+    <div>
+      <p class="mono" style="margin:0 0 18px">Quantum physics · Mahidol University · Bangkok</p>
+      <h1>Supawit<br><i>Wadsathorn</i></h1>
+      <div class="sub">
+        <div><span class="mono">Asking</span><b>Why is the world classical?</b></div>
+        <div><span class="mono">Working on</span><b>Coherence, resource theory &amp; quantum thermodynamics</b></div>
+        <div><span class="mono">Graduating</span><b>May 2027</b></div>
+      </div>
+      <p class="mono scroll-hint" style="margin:36px 0 0">Scroll</p>
+    </div>
+  </div>
+  <p class="caption mono">Fig. 1 — Quantum to classical. Each dot is a fresh measurement of a quantum state; as ħ<sub>eff</sub> → 0 they settle onto one classical orbit. Move your cursor across.<br><span class="accent">ħ<sub>eff</sub> = <span id="hbar">1.00</span></span></p>
+</header>
+
+<div class="layout">
+
+  <!-- ===================== SIDE INDEX ===================== -->
+  <aside class="index">
+    <div>
+      <img class="photo" src="assets/photo.svg" alt="Supawit Wadsathorn"> <!-- ✏️ EDIT: your photo -->
+      <p class="who">Supawit “Fame” Wadsathorn</p>
+      <p class="mono" style="margin:0">Quantum physics · DPST Scholar</p>
+      <ol class="toc">
+        <li><a href="#abstract"><span>Abstract</span></a></li>
+        <li><a href="#research"><span>Research</span></a></li>
+        <li><a href="#publications"><span>Publications</span></a></li>
+        <li><a href="#worldline"><span>Worldline</span></a></li>
+        <li><a href="#teaching"><span>Teaching</span></a></li>
+        <li><a href="#recognition"><span>Recognition</span></a></li>
+        <li><a href="#correspondence"><span>Correspondence</span></a></li>
+      </ol>
+    </div>
+    <div class="elsewhere">
+      <a href="https://orcid.org/0009-0008-2072-0896">ORCID ↗</a>
+      <a href="https://github.com/supawitwad-fame">GitHub ↗</a>
+      <!-- ✏️ EDIT: replace with your channel link, e.g. https://www.youtube.com/@yourhandle -->
+      <a href="https://www.youtube.com/results?search_query=Supawit+Wadsathorn">YouTube ↗</a>
+    </div>
+  </aside>
+
+  <main class="content">
+
+    <!-- 01 ABSTRACT -->
+    <section class="sec reveal" id="abstract">
+      <div class="sec-head"><span class="n">01</span><h2>Abstract</h2></div>
+      <p class="statement">I study the boundary of quantum mechanics: <em>how the classical world emerges</em> from the quantum one, and what quantum resources survive the crossing.</p>
+      <div class="prose">
+        <p>I'm a quantum physics researcher in my final undergraduate year at Mahidol University in Bangkok, on a full scholarship from the Royal Thai Government's DPST programme. In Asst. Prof. Sujin Suwanna's group I work on the quantum-to-classical transition, using quantum coherence, resource theory and mesoscopic quantum thermodynamics to ask what exactly a system loses when it becomes classical.</p>
+        <p>My earlier work, with Dr. David Senjaya, used non-Hermitian quantum mechanics to describe Gamow states, resonances that decay, bound to black holes, and led to two published papers. At Queen Mary University of London I applied perturbative field-theory methods to gravitational-wave sources. Next, I'm heading to a Master's or PhD in quantum physics, and eventually back to Thailand to teach and do research.</p>
+      </div>
+      <div class="figures">
+        <div><b>2</b><span class="mono">papers, 2026</span></div>
+        <div><b>4.00</b><span class="mono">GPA</span></div>
+        <div><b>3</b><span class="mono">research projects</span></div>
+        <div><b>1</b><span class="mono">quantum poster, IFSC 2026</span></div>
+      </div>
+    </section>
+
+    <!-- 02 RESEARCH -->
+    <section class="sec reveal" id="research">
+      <div class="sec-head"><span class="n">02</span><h2>Research</h2></div>
+      <div class="rows">
+        <div class="row">
+          <span class="mono">Aug 2026 — now<br><span class="accent">Mahidol</span></span>
+          <div>
+            <h3>Is “classicality” a quantum resource?</h3>
+            <p>Formalising the algebraic parameter of the Koopman–von Neumann formulation of classical mechanics as a quantum resource, and linking it to coherence measures and mesoscopic thermodynamics.</p>
+            <p class="mono with">Senior project · Asst. Prof. Sujin Suwanna</p>
+          </div>
+        </div>
+        <div class="row">
+          <span class="mono">May — Aug 2026<br><span class="accent">QMUL, London</span></span>
+          <div>
+            <h3>Field-theory methods for gravitational waves</h3>
+            <p>Perturbative, amplitude-inspired techniques applied to radiation from black-hole scattering, using post-Newtonian, post-Minkowskian and self-force expansions. I built a symbolic Mathematica pipeline that reduces the Fourier-type integrals to closed-form Bessel-K expressions, reproducing known 3PM results.</p>
+            <p class="mono with">Research visit · Prof. Rodolfo Russo · DPST-funded</p>
+          </div>
+        </div>
+        <div class="row">
+          <span class="mono">Dec 2025 — Jul 2026<br><span class="accent">Mahidol</span></span>
+          <div>
+            <h3>Gamow states &amp; non-Hermitian quantum mechanics</h3>
+            <p>Decaying quantum resonances, Gamow states, bound to black holes, treated as "gravitational atoms". I solved the spectra exactly with hypergeometric functions and read the complex energies and thermodynamics through non-Hermitian Hamiltonians.</p>
+            <p class="mono with">Two papers · Dr. David Senjaya</p>
+          </div>
+        </div>
+      </div>
+      <div class="keywords">
+        <span>quantum-to-classical transition</span><span>quantum coherence</span><span>quantum resource theory</span><span>Koopman–von Neumann mechanics</span>
+        <span>mesoscopic quantum thermodynamics</span><span>non-Hermitian QM &amp; Gamow states</span><span>quantum resonances</span><span>QFT methods</span>
+      </div>
+    </section>
+
+    <!-- 03 PUBLICATIONS -->
+    <section class="sec reveal" id="publications">
+      <div class="sec-head"><span class="n">03</span><h2>Publications</h2></div>
+      <ol class="refs">
+        <!-- ✏️ EDIT: add new papers at the top by copying an <li> -->
+        <li>
+          <div>
+            <h3>Exact investigation into plasma augmented gravitational atom</h3>
+            <p class="mono authors" style="margin:0"><b>S. Wadsathorn</b>, D. Senjaya — <i>Eur. Phys. J. C</i> 86 (2026) · open access</p>
+          </div>
+          <a class="doi" href="https://doi.org/10.1140/epjc/s10052-026-16127-8">DOI ↗</a>
+        </li>
+        <li>
+          <div>
+            <h3>Thermodynamics of Gamow states gravitationally bound to Reissner–Nordström black hole</h3>
+            <p class="mono authors" style="margin:0"><b>S. Wadsathorn</b>, D. Senjaya — <i>Nucl. Phys. B</i> 1024 (2026) 117364 · open access</p>
+          </div>
+          <a class="doi" href="https://doi.org/10.1016/j.nuclphysb.2026.117364">DOI ↗</a>
+        </li>
+      </ol>
+    </section>
+
+    <!-- 04 WORLDLINE -->
+    <section class="sec reveal" id="worldline">
+      <div class="sec-head"><span class="n">04</span><h2>Worldline</h2></div>
+      <ul class="worldline">
+        <!-- ✏️ EDIT: newest first -->
+        <li class="now"><span class="mono when">Nov 2026</span><div><h3>Poster, IFSC 2026</h3><p>“Commutator Dynamics as a Criterion for Quantum-to-Classical Transition”, Kasetsart University.</p></div></li>
+        <li><span class="mono when">Nov 2026</span><div><h3>CosmoGravitas II</h3><p>International conference on cosmology and gravitation, NAS, Mahidol.</p></div></li>
+        <li><span class="mono when">Aug 2026</span><div><h3>Began senior project</h3><p>Quantum coherence, mesoscopic thermodynamics and resource theory.</p></div></li>
+        <li><span class="mono when">May 2026</span><div><h3>London</h3><p>Three-month research visit, School of Mathematical Sciences, Queen Mary University of London.</p></div></li>
+        <li><span class="mono when">Mar 2026</span><div><h3>Seminar talk</h3><p>“Non-Hermitian Hamiltonians and Gamow States”, Department of Physics, Mahidol.</p></div></li>
+        <li><span class="mono when">Nov 2025</span><div><h3>SHEAP school</h3><p>Quantum Field Theory — A Trail to QED, NAS, Mahidol.</p></div></li>
+        <li><span class="mono when">Aug 2024</span><div><h3>Mahidol University</h3><p>B.Sc. Physics on a full DPST scholarship.</p></div></li>
+      </ul>
+    </section>
+
+    <!-- 05 TEACHING -->
+    <section class="sec reveal" id="teaching">
+      <div class="sec-head"><span class="n">05</span><h2>Teaching &amp; outreach</h2></div>
+      <div class="grid3">
+        <div><span class="mono">Oct 2025</span><h3>IJSO physics course</h3><p>Taught and mentored about 30 high-school students for the International Junior Science Olympiad, and wrote the course materials.</p></div>
+        <div><span class="mono">Ongoing</span><h3>TGAT 1 &amp; 2 tutor</h3><p>Preparing students for Thailand's university admission tests. I also built <a href="https://github.com/supawitwad-fame/grammar-arena">Grammar Arena</a>, a quiz game for English practice.</p></div>
+        <div><span class="mono">Sep 2026</span><h3>Physics Open House</h3><p>Explained superposition and entanglement to prospective students at Mahidol.</p></div>
+      </div>
+      <div class="channel" style="margin-top:28px">
+        <div>
+          <span class="mono">On YouTube</span>
+          <h3>Supawit Wadsathorn</h3>
+          <p>✏️ One line on what you post on your channel.</p> <!-- ✏️ EDIT -->
+        </div>
+        <a class="btn" href="https://www.youtube.com/results?search_query=Supawit+Wadsathorn">Watch ↗</a> <!-- ✏️ EDIT: channel link -->
+      </div>
+    </section>
+
+    <!-- 06 RECOGNITION -->
+    <section class="sec reveal" id="recognition">
+      <div class="sec-head"><span class="n">06</span><h2>Recognition &amp; toolkit</h2></div>
+      <div class="two">
+        <ul class="list">
+          <li><b>DPST full scholarship</b><span>Royal Thai Government · 2024 – present</span></li>
+          <li><b>Honorary Medal, Outstanding First-Year Achievement in Science</b><span>Prof. Dr. Tab Nilanidhi Foundation · 2024 · one of 115 nationwide</span></li>
+          <li><b>Thailand Physics Olympiad (POSN)</b><span>Advanced to Camp II · 2022</span></li>
+        </ul>
+        <ul class="list">
+          <li><b>Computation</b><span>Mathematica, Python, MATLAB, LaTeX</span></li>
+          <li><b>Mathematics</b><span>Complex analysis, group theory, differential geometry, differential equations</span></li>
+          <li><b>Languages</b><span>Thai (native), English (IELTS 7.5)</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 07 CORRESPONDENCE -->
+    <section class="sec corr reveal" id="correspondence">
+      <div class="sec-head"><span class="n">07</span><h2>Correspondence</h2></div>
+      <p class="mono" style="margin:0 0 14px">* For quantum research, collaborations and graduate opportunities</p>
+      <p class="big"><a href="mailto:supawit.wad@gmail.com">supawit.wad@gmail.com</a></p>
+      <div class="btns">
+        <a class="btn solid" href="mailto:supawit.wad@gmail.com">Write to me ↗</a>
+        <a class="btn" href="mailto:supawit.wad@student.mahidol.edu">University email ↗</a>
+        <a class="btn" href="https://orcid.org/0009-0008-2072-0896">ORCID ↗</a>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<footer>
+  <span class="mono">© 2026 Supawit Wadsathorn</span>
+  <span class="mono">[x̂, p̂] = iħ · Bangkok</span>
+</footer>
+
+<script>
+/* ---- Quantum-to-classical render (Fig. 1) ----
+   Each dot is drawn from a quantum probability cloud (a d-orbital-like state).
+   Turning "hbar" down (cursor to the right, or automatically) pulls the dots
+   onto a single classical Kepler orbit. */
+(() => {
+  const c = document.getElementById('qc'), x = c.getContext('2d');
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const read = document.getElementById('hbar');
+  let W, H, cx, cy, S, pts = [], k = 1, kTarget = null, running = true, t0 = performance.now();
+  function sample() {                    // rejection-sample r^4 e^{-r} * cos^2(2φ)
+    for (;;) {
+      const r = Math.random() * 14, phi = Math.random() * Math.PI * 2;
+      const p = Math.pow(r, 4) * Math.exp(-r) / 18.8 * Math.pow(Math.cos(2 * phi), 2);
+      if (Math.random() < p) return [r * Math.cos(phi), r * Math.sin(phi)];
+    }
+  }
+  function size() {
+    const d = Math.min(devicePixelRatio || 1, 2);
+    W = c.clientWidth; H = c.clientHeight; c.width = W * d; c.height = H * d; x.setTransform(d, 0, 0, d, 0, 0);
+    const wide = W > 900;
+    cx = wide ? W * 0.7 : W * 0.5; cy = wide ? H * 0.44 : H * 0.3;
+    S = Math.min(W, H) * (wide ? 0.042 : 0.036);
+    pts = Array.from({length: wide ? 2600 : 1500}, (_, i) => ({ q: sample(), lag: Math.pow(i / 2600, 1.4) * 2.6, s: Math.random() * 1.2 + .5 }));
+  }
+  function frame(now) {
+    const t = (now - t0) / 1000;
+    const auto = .5 + .5 * Math.sin(t * 0.35 - 1.2);           // breathes between quantum and classical
+    k += ((kTarget ?? auto) - k) * .05;
+    const kk = k * k * (3 - 2 * k);                             // smoothstep
+    x.globalAlpha = 1; x.fillStyle = still ? '#0b0c0e' : 'rgba(11,12,14,0.35)'; x.fillRect(0, 0, W, H);
+    // faint axes, like a phase-space plot
+    x.globalAlpha = .18; x.strokeStyle = '#8d8a85'; x.lineWidth = 1;
+    x.beginPath(); x.moveTo(cx - S * 13, cy); x.lineTo(cx + S * 13, cy); x.moveTo(cx, cy - S * 11); x.lineTo(cx, cy + S * 11); x.stroke();
+    // classical orbit guide fades in as hbar -> 0
+    const a = S * 7.5, b = S * 5.2, e = Math.sqrt(1 - (b * b) / (a * a)) * a;
+    x.globalAlpha = .35 * kk; x.strokeStyle = '#f0883e';
+    x.beginPath(); x.ellipse(cx - e * .55, cy, a, b, -0.35, 0, Math.PI * 2); x.stroke();
+    const th0 = t * 0.9;
+    for (const p of pts) {
+      if (!still && Math.random() < .04) p.q = sample();       // the cloud flickers: each frame is a new measurement
+      const th = th0 - p.lag;
+      const ex = a * Math.cos(th), ey = b * Math.sin(th), ca = Math.cos(-0.35), sa = Math.sin(-0.35);
+      const clx = cx - e * .55 + ex * ca - ey * sa, cly = cy + ex * sa + ey * ca;
+      const qx = cx + p.q[0] * S, qy = cy + p.q[1] * S;
+      const px = qx + (clx - qx) * kk, py = qy + (cly - qy) * kk;
+      const fade = kk * Math.max(0, 1 - p.lag / 2.6) + (1 - kk) * .75;
+      x.globalAlpha = .15 + .8 * fade;
+      x.fillStyle = p.lag < .05 && kk > .5 ? '#ffe2c8' : '#f0883e';
+      x.fillRect(px, py, p.s, p.s);
+    }
+    if (read) read.textContent = (1 - kk).toFixed(2);
+    if (!still && running) requestAnimationFrame(frame);
+  }
+  addEventListener('resize', size);
+  c.parentElement.addEventListener('pointermove', e => { kTarget = Math.min(1, Math.max(0, (e.clientX / innerWidth - .25) / .6)); });
+  c.parentElement.addEventListener('pointerleave', () => { kTarget = null; });
+  new IntersectionObserver(([en]) => { const was = running; running = en.isIntersecting; if (running && !was && !still) requestAnimationFrame(frame); }).observe(c);
+  size(); if (still) { k = 0; } requestAnimationFrame(frame);
+})();
+
+/* ---- Reveal sections + highlight the index ---- */
+const revealIO = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add('in'); revealIO.unobserve(e.target); }
+}), { threshold: .08 });
+document.querySelectorAll('.reveal').forEach(s => revealIO.observe(s));
+const links = [...document.querySelectorAll('.toc a')];
+const tocIO = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+}), { rootMargin: '-40% 0px -55% 0px' });
+document.querySelectorAll('main .sec').forEach(s => tocIO.observe(s));
+</script>
+</body>
+</html>
